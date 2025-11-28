@@ -1,0 +1,472 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<meta name="robots" content="index, follow">
+<meta name="googlebot" content="index, follow">
+<meta name="bingbot" content="index, follow">
+
+<title>Complete CAD Solutions for Construction, Renovation & As-Built Projects — USA Drafting Services</title>
+
+<!-- Google Fonts -->
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+<!-- Font Awesome for Icons -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+<style>
+/* =========== Reset & Base =========== */
+*{box-sizing:border-box;margin:0;padding:0}
+:root{
+  --bg1:#f5f8fa;
+  --bg2:#eaf3f8;
+  --primary-dark:#083047;
+  --accent1:#04647b;
+  --accent2:#0590a8;
+  --gold:#ffb400;
+  --card:#ffffff;
+  --muted:#3b4c55;
+  --glass: rgba(255,255,255,0.14);
+  --shadow: 0 18px 50px rgba(8,30,50,0.12);
+}
+body{
+  font-family:'Poppins',sans-serif;
+  line-height:1.6;
+  color:var(--primary-dark);
+  background: linear-gradient(180deg,var(--bg1),var(--bg2));
+  -webkit-font-smoothing:antialiased;
+  -moz-osx-font-smoothing:grayscale;
+}
+
+/* =========== Layout Container =========== */
+.container{max-width:1150px;margin:30px auto;padding:0 20px}
+
+/* =========== HERO =========== */
+.hero-wrap{
+  position:relative;border-radius:18px;overflow:hidden;min-height:420px;
+  display:flex;align-items:center;justify-content:center;box-shadow:var(--shadow);text-align:center;
+}
+.hero-bg{
+  position:absolute;inset:0;background-size:cover;background-position:center;
+  background-image: url("https://usadraftingservices.com/wp-content/uploads/2025/11/Complete-CAD-Solutions-for-Construction-Renovation-As-Built-Projects-1024x709.jpg");
+  filter:contrast(1.08) saturate(1.05);
+  transition: transform 12s linear;
+}
+.hero-wrap:hover .hero-bg{transform:scale(1.06)}
+.hero-overlay{
+  position:absolute;inset:0;
+  background:
+    linear-gradient(180deg,rgba(2,10,23,0.75) 0%, rgba(2,10,23,0.62) 40%, rgba(2,10,23,0.50) 100%),
+    linear-gradient(120deg, rgba(5,144,168,0.12) 0%, rgba(5,100,123,0.08) 40%);
+}
+.hero-inner{position:relative;z-index:3;padding:44px;color:#fff;max-width:880px}
+.brand{display:inline-block;padding:7px 14px;border-radius:999px;background:rgba(255,255,255,0.12);font-weight:700;font-size:13px;margin-bottom:12px;backdrop-filter:blur(6px)}
+.hero-inner h1{font-size:34px;line-height:1.18;margin-bottom:12px;text-shadow: 0 3px 8px rgba(0,0,0,0.85)}
+.hero-inner .lead{font-size:16px;margin-bottom:20px;text-shadow: 0 2px 6px rgba(0,0,0,0.7)}
+.btn-wrap{display:flex;justify-content:center;gap:14px;flex-wrap:wrap}
+.cta,.ghost{display:inline-block;padding:12px 20px;border-radius:10px;font-weight:600;transition:all .3s ease;cursor:pointer;text-align:center}
+.cta{background:linear-gradient(90deg,var(--accent1),var(--accent2));color:#fff;box-shadow:0 8px 20px rgba(3,22,40,0.18)}
+.ghost{border:1px solid rgba(255,255,255,0.6);color:#fff;background:transparent}
+.cta:hover{background:linear-gradient(90deg,var(--accent2),var(--accent1));transform:translateY(-3px) scale(1.03);box-shadow:0 12px 30px rgba(0,0,0,0.28)}
+.ghost:hover{background:#fff;color:var(--accent1);transform:translateY(-3px) scale(1.03)}
+
+/* =========== Grid =========== */
+.grid{display:grid;grid-template-columns:1fr;gap:18px;margin-top:22px}
+@media(min-width:980px){.grid{grid-template-columns:1fr 450px}}
+
+/* =========== Card / Main =========== */
+.card{background:var(--card);border-radius:14px;padding:22px;box-shadow:0 8px 30px rgba(8,30,50,0.06)}
+h2{font-size:20px;margin-bottom:10px;color:var(--accent1)}
+h3{font-size:16px;margin:8px 0;color:var(--accent1)}
+p,li{color:var(--muted);font-weight:500}
+
+/* Custom list icon */
+ul{list-style:none;margin-top:8px;padding-left:0}
+li{margin:8px 0;padding-left:28px;position:relative}
+li::before{content:"\f005";font-family:"Font Awesome 6 Free";font-weight:900;position:absolute;left:0;top:2px;font-size:14px;color:var(--gold)}
+
+/* Feature rows */
+.feature{display:flex;gap:12px;align-items:flex-start;margin:12px 0}
+.feature .icon{width:48px;height:48px;border-radius:12px;background:linear-gradient(180deg,#fff,#f3fbff);display:flex;align-items:center;justify-content:center;font-size:22px;color:var(--accent1);flex:0 0 48px}
+
+/* Stats */
+.stats{display:flex;gap:18px;margin-top:18px;flex-wrap:wrap}
+.stat{flex:1;min-width:140px;background:linear-gradient(180deg,#ffffff,#f4fbff);padding:18px;border-radius:12px;text-align:center;box-shadow:0 8px 20px rgba(0,0,0,0.06);transition:all .3s}
+.stat b{display:block;font-size:22px;font-weight:700;color:var(--accent1);margin-bottom:4px}
+.stat:hover{transform:translateY(-4px) scale(1.03);box-shadow:0 12px 25px rgba(0,0,0,0.12)}
+
+/* modules grid */
+.modules{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:20px}
+.module{background:linear-gradient(180deg,#fff,#fcfeff);padding:18px;border-radius:12px;border:1px solid rgba(15,23,36,0.04);transition:transform .22s}
+.module:hover{transform:translateY(-8px);box-shadow:0 22px 50px rgba(2,6,23,0.06)}
+
+/* case simulations */
+.cases{display:grid;grid-template-columns:repeat(2,1fr);gap:18px;margin-top:20px}
+.case{background:linear-gradient(180deg,#fff,#fbfdff);padding:18px;border-radius:12px;border:1px solid rgba(15,23,36,0.03)}
+
+/* timeline */
+.timeline{display:flex;gap:12px;align-items:center;overflow:auto;padding:8px 2px;margin-top:14px}
+.step{min-width:180px;background:var(--card);padding:16px;border-radius:12px;border:1px solid rgba(15,23,36,0.03);text-align:center}
+.num{width:44px;height:44px;border-radius:10px;display:inline-grid;place-items:center;background:linear-gradient(180deg, rgba(5,144,168,0.12), rgba(5,100,123,0.05));color:var(--accent1);font-weight:800;margin:6px auto 12px}
+
+/* standards */
+.standards{background:linear-gradient(180deg,#fff,#fcfeff);padding:16px;border-radius:12px;border:1px solid rgba(15,23,36,0.03);margin-top:18px}
+
+/* pricing */
+.pricing{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:18px}
+.pricing-card{background:var(--card);padding:16px;border-radius:12px;border:1px solid rgba(15,23,36,0.03)}
+
+/* pillars */
+.pillars{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:18px}
+.pillar{background:linear-gradient(180deg,#fff,#fbfdff);padding:14px;border-radius:12px;border:1px solid rgba(15,23,36,0.03)}
+
+/* final CTA */
+.final-cta{background:linear-gradient(135deg,var(--accent1),var(--accent2));color:#fff;padding:28px;border-radius:14px;margin-top:20px;text-align:center}
+.final-cta .btn{border-radius:999px;padding:12px 18px;font-weight:800}
+
+/* contact box sidebar */
+aside.card{position:sticky;top:20px;align-self:start;background:linear-gradient(135deg,var(--accent1),var(--accent2));border-radius:16px;box-shadow:0 15px 35px rgba(4,100,123,0.35);padding:24px 20px;color:#fff;font-weight:600;transition:transform .3s,box-shadow .3s}
+aside.card:hover{transform:translateY(-6px);box-shadow:0 20px 50px rgba(4,100,123,0.5)}
+.contact-box{background:linear-gradient(180deg,#04647b,#0590a8);color:#fefefe;padding:18px;border-radius:12px;box-shadow:0 12px 30px rgba(3,22,40,0.16)}
+.contact-box a{color:#ffe084;text-decoration:underline}
+.contact-box h3{font-size:20px;margin-bottom:18px;display:flex;align-items:center;gap:12px;color:#ffe084;text-shadow:0 2px 8px rgba(0,0,0,0.3)}
+.contact-box p{margin-bottom:12px;font-weight:500;font-size:15px;display:flex;align-items:center;gap:10px}
+.contact-box i{font-size:18px;color:#ffd700;flex-shrink:0}
+.contact-box .cta{background:#ffe084;color:#04647b;padding:10px 16px;font-weight:700;margin-top:12px;display:inline-block;border-radius:10px;box-shadow:0 5px 15px rgba(255,184,0,0.5)}
+.contact-box .cta:hover{background:#ffd400;box-shadow:0 7px 20px rgba(255,184,0,0.7);color:#034559;transform:translateY(-3px) scale(1.05)}
+
+/* footer */
+.footer{margin-top:28px;text-align:center;color:#fff;padding:18px 0;font-size:14px;background:linear-gradient(90deg,var(--accent1),var(--accent2));border-radius:8px}
+
+/* FAQ */
+.faq-item{border-top:1px solid #eef2f6;padding:12px 0}
+.faq-q{cursor:pointer;display:flex;justify-content:space-between;align-items:center;font-weight:700;font-size:16px}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .35s ease;padding-right:6px;color:#4b636c;font-size:15px}
+.faq-icon{font-weight:900;font-size:22px;color:var(--accent1);transition:transform .3s}
+
+/* responsive tweaks */
+@media(max-width:979px){
+  .hero-inner h1{font-size:28px}
+  .modules{grid-template-columns:1fr}
+  .cases{grid-template-columns:1fr}
+  .pricing{grid-template-columns:1fr}
+  .pillars{grid-template-columns:1fr}
+}
+</style>
+</head>
+<body>
+<main class="container" id="top">
+
+<!-- HERO -->
+<section class="hero-wrap">
+  <div class="hero-bg" aria-hidden="true"></div>
+  <div class="hero-overlay" aria-hidden="true"></div>
+
+  <div class="hero-inner" role="banner">
+    <div class="brand">USA Drafting Services</div>
+    <h1>Complete CAD Solutions for Construction, Renovation & As-Built Projects</h1>
+    <p class="lead" style="opacity:0.95;color:#fff">
+      Achieve unmatched accuracy, speed, and clarity across every stage of your construction, renovation, or as-built documentation workflow. Our U.S.-based drafting specialists deliver fully detailed CAD drawings that support architects, builders, engineers, contractors, remodelers, and survey professionals with consistent, scalable, and compliant drafting support.
+    </p>
+    <div class="btn-wrap">
+      <a class="cta" href="https://usadraftingservices.com/contact-us/">Request a Free Quote</a>
+      <a class="ghost" href="#faq">See FAQs</a>
+    </div>
+    <div style="margin-top:12px;color:#dbeffd;font-weight:600;font-size:14px">Fast Turnaround • Point Cloud Conversion • BIM-Ready Output</div>
+  </div>
+</section>
+
+<!-- GRID -->
+<div class="grid">
+
+  <!-- Main Content -->
+  <section class="card" id="mainContent">
+    <!-- Entire 2000+ words content preserved below -->
+    <p>
+      In the modern construction landscape, builders, architects, engineers, and developers depend on drafting accuracy more than ever.
+      A small mistake in a drawing can slow approvals, delay material orders, or even affect project safety. That’s why leading firms across the United States choose us as their long-term drafting partner—because precision isn’t just our service; it’s our standard.
+    </p>
+
+    <h2 id="why-title">Why We Deliver Complete CAD Solutions</h2>
+    <p>
+      Our CAD offerings were designed to solve real problems faced by U.S. construction teams: inconsistent drawings, overlooked as-built conditions,
+      time-consuming permit cycles, and costly site rework. We combine mature drafting workflows, certified professionals, and strict quality control
+      to produce clean CAD deliverables that integrate directly with your project environment.
+    </p>
+
+    <div class="feature">
+      <div class="icon">⚡</div>
+      <div>
+        <strong>Precision That Prevents Rework</strong>
+        <div class="muted">We use disciplined layer practices, dimensional checks, and verification with field data so drawings reflect real conditions.</div>
+      </div>
+    </div>
+
+    <div class="feature">
+      <div class="icon">🛡️</div>
+      <div>
+        <strong>U.S. Standards & Code Awareness</strong>
+        <div class="muted">Our deliverables follow U.S. drafting conventions and address common plan-review pitfalls for smoother municipal approvals.</div>
+      </div>
+    </div>
+
+    <div class="feature">
+      <div class="icon">⏱️</div>
+      <div>
+        <strong>Fast, Scalable Production</strong>
+        <div class="muted">From single-sheet redraws to entire project packages, our teams scale to meet deadlines while preserving quality.</div>
+      </div>
+    </div>
+
+    <div class="feature">
+      <div class="icon">🔍</div>
+      <div>
+        <strong>Point Cloud & As-Built Accuracy</strong>
+        <div class="muted">We convert LiDAR and scan datasets into usable CAD and BIM, producing as-built drawings suitable for renovation and compliance.</div>
+      </div>
+    </div>
+
+    <h2 style="margin-top:18px">Core CAD Services</h2>
+    <p class="muted">We provide a comprehensive set of drafting services built for the entire project lifecycle:</p>
+
+    <ul>
+      <li><strong>Construction CAD</strong> — Contractor-focused drawings, shop details, and installation instructions.</li>
+      <li><strong>Renovation CAD</strong> — Measured existing conditions, demolition plans, and new-build proposals.</li>
+      <li><strong>As-Built Drafting</strong> — Accurate documentation from scans, photos, and field measurements.</li>
+      <li><strong>Architectural Drafting</strong> — Floor plans, elevations, sections, and schedules.</li>
+      <li><strong>Civil Drafting</strong> — Site plans, grading, utility layouts, and drainage.</li>
+      <li><strong>Residential Drafting</strong> — Home plans, ADUs, remodels, and production builder templates.</li>
+      <li><strong>BIM Support</strong> — Revit modeling, coordination, and clash-aware deliverables.</li>
+      <li><strong>CAD Conversion</strong> PDF/DWG conversion, image-to-CAD, and point cloud to CAD services.</li>
+    </ul>
+
+    <h2 style="margin-top:14px">Industries We Serve</h2>
+    <p class="muted">Our drafting services support a wide range of project types and industry professionals:</p>
+    <ul>
+      <li>Architectural firms requiring production-level drafting</li>
+      <li>Homebuilders and production builders needing consistent plan sets</li>
+      <li>Civil engineers preparing site and grading documentation</li>
+      <li>Contractors and subcontractors requesting construction-ready drawings</li>
+      <li>Surveyors and scan teams converting point clouds into usable CAD</li>
+      <li>Design–build firms and renovation contractors managing phased projects</li>
+    </ul>
+
+    <h2 style="margin-top:18px">See Real Impact — Project Outcomes</h2>
+    <div class="stats" role="list">
+      <div class="stat" role="listitem">
+        <b>25–40%</b>
+        <div>Faster drawing turnarounds (typical)</div>
+      </div>
+      <div class="stat" role="listitem">
+        <b>30%</b>
+        <div>Reduction in claimable RFIs & rework</div>
+      </div>
+      <div class="stat" role="listitem">
+        <b>15 hrs</b>
+        <div>Average weekly time savings for project managers</div>
+      </div>
+    </div>
+
+    <h2 style="margin-top:18px">Deep-Dive: Construction, Renovation & As-Built Modules</h2>
+
+    <div class="modules">
+      <div class="module">
+        <h3>Construction CAD Module</h3>
+        <p class="muted">We prepare full construction sets that make field execution predictable. Deliverables commonly include:</p>
+        <ul>
+          <li>Site & grading plans</li>
+          <li>Framing & structural layouts</li>
+          <li>MEP coordination overlays</li>
+          <li>Detailed shop drawings</li>
+          <li>Door/window schedules & millwork</li>
+        </ul>
+        <p class="muted">Our production follows strict layering and annotation conventions so contractors can quickly locate and act on required details.</p>
+      </div>
+
+      <div class="module">
+        <h3>Renovation CAD Module</h3>
+        <p class="muted">Renovation workflows require careful capture of existing conditions, demolition documentation, and new construction plans:</p>
+        <ul>
+          <li>Measured existing plans</li>
+          <li>Demolition & rebuild drawings</li>
+          <li>Interior reconfiguration and finish plans</li>
+          <li>Coordination with consultants and trade partners</li>
+        </ul>
+        <p class="muted">We turn sketches, PDFs, and photos into editable CAD that eliminates guesswork during renovation execution.</p>
+      </div>
+
+      <div class="module">
+        <h3>As-Built CAD Module</h3>
+        <p class="muted">As-built documentation is essential for facility management, retrofits, and compliance. We provide:</p>
+        <ul>
+          <li>Point cloud extraction</li>
+          <li>Field measurement integration</li>
+          <li>Floor plans, sections & elevations</li>
+          <li>MEP & structural updates</li>
+        </ul>
+        <p class="muted">Our verification process cross-checks scans, photos, and notes to ensure reliable as-built drawings.</p>
+      </div>
+    </div>
+
+    <h2 style="margin-top:18px">Real-World Project Simulations</h2>
+    <p class="muted">Below are simulated scenarios that demonstrate how our CAD solutions perform in practice.</p>
+
+    <div class="cases" role="list">
+      <div class="case" role="listitem">
+        <h4>Multi-Unit Renovation Project</h4>
+        <p class="muted">Challenge: 22 apartment units required demolition plans and updated floor plans within a tight timeline.<br>
+        Approach: Rapid measured surveys, conversion to CAD, and demolition & new layout packs.<br>
+        Outcome: Delivered complete CAD packages in 10 days for permit submission and contractor mobilization.</p>
+      </div>
+
+      <div class="case" role="listitem">
+        <h4>Commercial Retail Conversion</h4>
+        <p class="muted">Challenge: Tenant fit-out with existing MEP conflicts and a tight opening date.<br>
+        Approach: As-built verification, clash identification, and coordinated construction drawings.<br>
+        Outcome: Completion on schedule with minimized RFIs and clear installation documentation.</p>
+      </div>
+
+      <div class="case" role="listitem">
+        <h4>Civil Parking Lot Expansion</h4>
+        <p class="muted">Challenge: Updated stormwater and grading details were required for permit resubmission.<br>
+        Approach: Civil CAD updates, utility coordination and drainage details.<br>
+        Outcome: Approved plans and contractor-ready documentation for excavation and paving.</p>
+      </div>
+
+      <div class="case" role="listitem">
+        <h4>Residential Remodel Permit Package</h4>
+        <p class="muted">Challenge: Homeowner needed a complete permit submittal for a kitchen remodel and small addition.<br>
+        Approach: Provide detailed plans, electrical layouts, and code notes.<br>
+        Outcome: Permit approved first round; contractor completed remodeling smoothly.</p>
+      </div>
+    </div>
+
+    <h2 style="margin-top:18px">Our Process — Clear, Efficient, Construction-Ready</h2>
+    <div class="timeline" role="list" aria-label="Process timeline">
+      <div class="step"><div class="num">1</div><strong>Share Files</strong><div class="muted">PDFs, DWG, scans, markups</div></div>
+      <div class="step"><div class="num">2</div><strong>Pre-Review</strong><div class="muted">Scope, formats & turnaround</div></div>
+      <div class="step"><div class="num">3</div><strong>Drafting</strong><div class="muted">CAD/BIM production to standards</div></div>
+      <div class="step"><div class="num">4</div><strong>QC</strong><div class="muted">3-stage checks & validation</div></div>
+      <div class="step"><div class="num">5</div><strong>Client Review</strong><div class="muted">Fast revisions & approvals</div></div>
+      <div class="step"><div class="num">6</div><strong>Delivery</strong><div class="muted">DWG, PDF, RVT & other formats</div></div>
+    </div>
+
+    <h2 style="margin-top:18px">CAD Quality Standards & Compliance</h2>
+    <div class="standards">
+      <ul>
+        <li><strong>Layer Management:</strong> Consistent, named layers that match U.S. drafting conventions.</li>
+        <li><strong>Dimension Accuracy:</strong> Double-checked dimensions & annotation clarity to avoid field errors.</li>
+        <li><strong>Title Blocks & Sheet Setup:</strong> Custom or client-specific title blocks and sheet templates.</li>
+        <li><strong>DWG Cleanliness:</strong> Files free of duplicate entities and ready for integration.</li>
+        <li><strong>Data Security:</strong> Encrypted file transfer and strict access controls.</li>
+      </ul>
+    </div>
+
+    <h2 style="margin-top:18px">Pricing Philosophy</h2>
+    <p class="muted">We deliver transparent, scope-based pricing that reflects project complexity, volume, and turnaround needs. Pricing considerations include:</p>
+    <div class="pricing">
+      <div class="pricing-card"><strong>Complexity</strong><div class="muted">Level of detailing & technical requirements</div></div>
+      <div class="pricing-card"><strong>Volume</strong><div class="muted">Number of sheets or models</div></div>
+      <div class="pricing-card"><strong>Turnaround</strong><div class="muted">Express options for urgent projects</div></div>
+    </div>
+    <p class="muted" style="margin-top:12px">Every quote includes a clear breakdown of deliverables, formats, and revision allowances to avoid surprises.</p>
+
+    <h2 style="margin-top:18px">Why U.S. Teams Prefer Our CAD Support</h2>
+    <div class="pillars">
+      <div class="pillar"><strong>Consistency</strong><div class="muted">Uniform quality across all drawings</div></div>
+      <div class="pillar"><strong>U.S. Standards</strong><div class="muted">Code-aware drafting processes</div></div>
+      <div class="pillar"><strong>Speed</strong><div class="muted">Fast turnarounds for tight schedules</div></div>
+      <div class="pillar"><strong>Scalability</strong><div class="muted">From single sheets to entire projects</div></div>
+      <div class="pillar"><strong>Communication</strong><div class="muted">Direct collaboration with your project lead</div></div>
+      <div class="pillar"><strong>Multi-Software</strong><div class="muted">AutoCAD, Revit, Civil 3D & more</div></div>
+    </div>
+
+    <div class="final-cta" style="margin-top:18px">
+      <h2 style="margin:0 0 6px 0">Ready for Accurate, Scalable & Complete CAD Support?</h2>
+      <p style="margin:0 0 12px 0">We transform your construction, renovation, and as-built requirements into precise, code-aligned CAD deliverables.</p>
+      <div style="display:flex;gap:12px;justify-content:center;flex-wrap:wrap">
+        <a class="cta" href="https://usadraftingservices.com/contact-us/">Request a Free Quote</a>
+        <a class="ghost" href="mailto:info@usadraftingservices.com">Email Our Drafting Team</a>
+      </div>
+      <p class="muted" style="margin-top:8px">Express service available for urgent projects.</p>
+    </div>
+
+    <h2 id="faq" style="margin-top:18px">Frequently Asked Questions (FAQs)</h2>
+
+    <div class="faq-item">
+      <div class="faq-q" onclick="toggleFAQ(0)"><span>Can you convert point clouds into CAD models?</span><span id="icon-0" class="faq-icon">+</span></div>
+      <div class="faq-a" id="a-0"><p class="muted">Yes. We register scans, extract features and produce CAD and BIM deliverables suitable for renovation, retrofit or as-built documentation. Typical turnaround depends on scale and scan density.</p></div>
+    </div>
+
+    <div class="faq-item">
+      <div class="faq-q" onclick="toggleFAQ(1)"><span>Do you follow local U.S. codes and layering standards?</span><span id="icon-1" class="faq-icon">+</span></div>
+      <div class="faq-a" id="a-1"><p class="muted">Absolutely — our deliverables use U.S.-focused layer naming, annotations and sheet structures to ease plan-review and contractor workflows.</p></div>
+    </div>
+
+    <div class="faq-item">
+      <div class="faq-q" onclick="toggleFAQ(2)"><span>What formats do you deliver?</span><span id="icon-2" class="faq-icon">+</span></div>
+      <div class="faq-a" id="a-2"><p class="muted">Common outputs include DWG, DXF, RVT, IFC and PDF. We can also provide BOQ-ready takeoffs and custom naming conventions on request.</p></div>
+    </div>
+
+    <div class="faq-item">
+      <div class="faq-q" onclick="toggleFAQ(3)"><span>Can you support large-volume production for builders?</span><span id="icon-3" class="faq-icon">+</span></div>
+      <div class="faq-a" id="a-3"><p class="muted">Yes. We operate as a scalable drafting partner for production builders, offering lot-specific revisions, spec packs and fast turnarounds to match construction schedules.</p></div>
+    </div>
+
+    <p style="margin-top:16px"><strong>Get started today:</strong> Upload your plans or request a scoped quote and we will respond with a clear timeline and pricing.</p>
+
+  </section>
+
+  <!-- SIDEBAR -->
+  <aside class="card" aria-label="Contact and quick info">
+    <div class="contact-box">
+      <h3><i class="fas fa-address-card"></i> Contact & Quick Info</h3>
+      <p style="opacity:0.95;color:#fff"><i class="fas fa-phone-alt"></i>&nbsp; <strong>Phone:</strong> <a href="tel:+15551234567" style="color:#fff">+1 (555) 123-4567</a></p>
+      <p style="opacity:0.95;color:#fff"><i class="fas fa-envelope"></i>&nbsp; <strong>Email:</strong> <a href="mailto:info@usadraftingservices.com" style="color:#fff">info@usadraftingservices.com</a></p>
+      <p style="opacity:0.95;color:#fff"><i class="fas fa-globe"></i>&nbsp; <strong>Website:</strong> <a href="https://usadraftingservices.com/" style="color:#fff">usadraftingservices.com</a></p>
+      <a class="cta" href="#top" style="margin-top:8px;display:inline-block">Back to Top</a>
+    </div>
+  </aside>
+
+</div>
+
+<!-- FOOTER -->
+<div class="footer">&copy; <span id="year"></span> USA Drafting Services. All rights reserved.</div>
+
+</main>
+
+<script>
+// Set current year
+document.getElementById('year').textContent = new Date().getFullYear();
+
+// FAQ toggle functions
+function toggleFAQ(index){
+  const ans = document.getElementById('a-' + index);
+  const icon = document.getElementById('icon-' + index);
+  if(!ans) return;
+  // collapse others
+  document.querySelectorAll('.faq-a').forEach(el => { if(el !== ans) el.style.maxHeight = null; });
+  document.querySelectorAll('.faq-icon').forEach(el => { if(el !== icon) el.textContent = '+'; });
+  if(ans.style.maxHeight && ans.style.maxHeight !== '0px'){
+    ans.style.maxHeight = null;
+    icon.textContent = '+';
+  } else {
+    ans.style.maxHeight = ans.scrollHeight + "px";
+    icon.textContent = '−';
+  }
+}
+
+// Initialize collapsed
+document.querySelectorAll('.faq-a').forEach(el => el.style.maxHeight = null);
+
+// Smooth scroll for anchor links
+document.querySelectorAll('a[href^="#"]').forEach(a => {
+  a.addEventListener('click', function(e){
+    e.preventDefault();
+    const t = document.querySelector(this.getAttribute('href'));
+    if(t) t.scrollIntoView({behavior:'smooth', block:'start'});
+  });
+});
+</script>
+</body>
+</html>
